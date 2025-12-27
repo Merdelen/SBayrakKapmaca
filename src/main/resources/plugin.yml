@@ -1,0 +1,22 @@
+name: SBayrakKapmaca
+version: 1.0.0
+main: me.sbayrak.sbayrakkapmaca.SBayrakKapmaca
+api-version: "1.19"
+softdepend: [PlaceholderAPI]
+Author: Mert Seçkin
+
+commands:
+  sbayrak:
+    description: SBayrakKapmaca admin komutlari
+    usage: /sbayrak
+    permission: sbayrak.admin
+  bayrak:
+    description: Etkinlige katil
+    usage: /bayrak | /bayrak top | /bayrak istatistik
+    permission: sbayrak.use
+
+permissions:
+  sbayrak.admin:
+    default: op
+  sbayrak.use:
+    default: true

@@ -1,0 +1,112 @@
+genel:
+  prefix: "&6&lSBK &8» &r"
+  join-teleport:
+    aktif: true
+
+event:
+  varsayilan-sure-dakika: 10
+
+arena:
+  boyut: 30
+
+bossbar:
+  aktif: true
+  baslik: "&6&lSBK &8» &eKalan Süre: &f%kalan%"
+  sure-saniye: -1
+
+anti:
+  potion:
+    aktif: true
+
+duyuru:
+  basladi:
+    - "&eBayrak Kapmaca etkinliği başladı!"
+    - "&7Bayrağı süre bitene kadar elinde tut."
+  katil-hatirlat:
+    - "&8&m--------------------------------"
+    - "&eBayrak Kapmaca başladı!"
+    - "&7Katılmak için: &a&l/bayrak"
+    - "&8&m--------------------------------"
+  durdu:
+    - "&cBayrak Kapmaca etkinliği durduruldu."
+  bitti:
+    - "&aBayrak Kapmaca etkinliği sona erdi."
+  katildin:
+    - "&aEtkinliğe katıldın."
+  join-yok:
+    - "&cKatılım noktası ayarlanmamış."
+  arena-yok:
+    - "&cArena merkezi ayarlanmamış."
+  durum:
+    - "&eEtkinlik Durumu: &f%aktif%"
+    - "&eKalan Süre: &f%kalan%"
+  kazandi:
+    - "&aEtkinlik bitti!"
+    - "&eKazanan: &6%oyuncu%"
+    - "&7Ödülün verildi."
+  kazanan-yok:
+    - "&cEtkinlik bitti ama kazanan yok."
+
+bayrak:
+  item:
+    material: RED_BANNER
+    isim: "&e⚑ &6&lBAYRAK"
+    lore:
+      - "&7Bu bayrağı ele geçir"
+      - "&7ve süre bitene kadar tut!"
+    custom-model-data: 0
+
+  hologram:
+    aktif: true
+    satirlar:
+      - "&e⚑ &6&lBAYRAK"
+      - "&7Almak için vur"
+
+  transfer-mesaji:
+    aktif: true
+    format: "&e%alan% &7bayrağı &c%kaptiran% &7kişisinden aldı!"
+
+odul:
+  aktif: true
+  komutlar:
+    - "give %oyuncu% diamond 3"
+    - "eco give %oyuncu% 1000"
+
+sesler:
+  katildi:
+    aktif: true
+    ses: ENTITY_PLAYER_LEVELUP
+    ses_seviyesi: 1.0
+    pitch: 1.2
+
+  bayrak-alindi:
+    aktif: true
+    ses: ENTITY_PLAYER_LEVELUP
+    ses_seviyesi: 1.2
+    pitch: 1.5
+
+  bayrak-transfer:
+    aktif: true
+    ses: ENTITY_EXPERIENCE_ORB_PICKUP
+    ses_seviyesi: 1.0
+    pitch: 1.3
+
+  odul:
+    aktif: true
+    ses: UI_TOAST_CHALLENGE_COMPLETE
+    ses_seviyesi: 1.0
+    pitch: 1.0
+
+mesajlar:
+  admin-yardim:
+    - "&8&m------------------------------"
+    - "&6&lSBK &8» &eAdmin Komutları"
+    - "&8"
+    - "&e➤ &6/sbayrak arenasec &8- &7Arena merkezini ayarlar"
+    - "&e➤ &6/sbayrak arenagoster &8- &7Arena sınırlarını gösterir"
+    - "&e➤ &6/sbayrak setspawn &8- &7Katılım noktasını ayarlar"
+    - "&e➤ &6/sbayrak baslat &f[dakika] &8- &7Etkinliği başlatır"
+    - "&e➤ &6/sbayrak durdur &8- &7Etkinliği durdurur"
+    - "&e➤ &6/sbayrak durum &8- &7Durum ve süre bilgisini gösterir"
+    - "&e➤ &6/sbayrak reload &8- &7Config'i yeniler"
+    - "&8&m------------------------------"
